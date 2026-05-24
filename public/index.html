@@ -51,7 +51,29 @@
                         </a>
                     </li>
                 </ul>
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" class="md:hidden flex items-center p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
             </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-white border-b border-gray-200 shadow-lg z-50">
+                    <ul class="flex flex-col p-4 gap-3 text-sm font-medium">
+                        <li><a href="#about" class="text-gray-700 hover:text-blt-red block py-2">About</a></li>
+                        <li><a href="#features" class="text-gray-700 hover:text-blt-red block py-2">Features</a></li>
+                        <li><a href="#blockchains" class="text-gray-700 hover:text-blt-red block py-2">Blockchains</a></li>
+                        <li><a href="#docs" class="text-gray-700 hover:text-blt-red block py-2">Documentation</a></li>
+                        <li>
+                            <a href="https://github.com/OWASP-BLT/BLT-Rewards" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 border border-blt-red text-blt-red rounded-md hover:bg-blt-red hover:text-white transition-colors">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </li>
+                    </ul>
+                </div>
         </nav>
     </header>
 
